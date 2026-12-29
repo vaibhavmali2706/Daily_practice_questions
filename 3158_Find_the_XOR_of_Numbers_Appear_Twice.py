@@ -1,5 +1,5 @@
 class Solution:
-    def duplicateNumbersXOR(self, nums: List[int]) -> int:
+    def duplicateNumbersXOR(self, nums) -> int:
         dict = {}
         for i in nums:
             if i in dict:
@@ -15,7 +15,7 @@ s=Solution()
 print(s.duplicateNumbersXOR([1,2,3,2,4,5,1,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]))
 
 class Solution1:
-    def duplicateNumbersXOR(self, nums: List[int]) -> int:
+    def duplicateNumbersXOR(self, nums) -> int:
         res = 0
         seen = set()
         for i in nums:

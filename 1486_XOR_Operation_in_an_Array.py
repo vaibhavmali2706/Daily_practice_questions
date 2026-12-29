@@ -29,3 +29,4 @@ class Solution2:
         return r
 s=Solution2()
 print(s.xorOperation(12,3)) 
+
